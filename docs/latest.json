@@ -1,6 +1,6 @@
 {
-  "timestamp_utc": "2026-12-21T14:28:42.586481+00:00",
-  "date": "2026-12-21",
+  "timestamp_utc": "2026-12-22T13:37:22.251752+00:00",
+  "date": "2026-12-22",
   "total_models_seen": 95,
   "tested_models_count": 49,
   "supported_count": 15,
@@ -158,7 +158,7 @@
       "model": "gpt-4.1",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 1469.12,
+      "latency_ms": 4167.52,
       "model_returned": "gpt-4.1-2025-04-14",
       "error_type": null,
       "error_message": null
@@ -167,7 +167,7 @@
       "model": "gpt-4.1-2025-04-14",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 1314.63,
+      "latency_ms": 1190.44,
       "model_returned": "gpt-4.1-2025-04-14",
       "error_type": null,
       "error_message": null
@@ -176,7 +176,7 @@
       "model": "gpt-4.1-mini",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 878.8,
+      "latency_ms": 1191.86,
       "model_returned": "gpt-4.1-mini-2025-04-14",
       "error_type": null,
       "error_message": null
@@ -185,7 +185,7 @@
       "model": "gpt-4.1-mini-2025-04-14",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 754.56,
+      "latency_ms": 2772.87,
       "model_returned": "gpt-4.1-mini-2025-04-14",
       "error_type": null,
       "error_message": null
@@ -194,7 +194,7 @@
       "model": "gpt-4o",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 1235.09,
+      "latency_ms": 609.91,
       "model_returned": "gpt-4o-2024-08-06",
       "error_type": null,
       "error_message": null
@@ -203,7 +203,7 @@
       "model": "gpt-4o-2024-08-06",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 672.8,
+      "latency_ms": 891.07,
       "model_returned": "gpt-4o-2024-08-06",
       "error_type": null,
       "error_message": null
@@ -212,7 +212,7 @@
       "model": "gpt-4o-2024-11-20",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 1142.65,
+      "latency_ms": 717.8,
       "model_returned": "gpt-4o-2024-11-20",
       "error_type": null,
       "error_message": null
@@ -221,7 +221,7 @@
       "model": "gpt-4o-mini",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 1085.75,
+      "latency_ms": 2452.78,
       "model_returned": "gpt-4o-mini-2024-07-18",
       "error_type": null,
       "error_message": null
@@ -230,7 +230,7 @@
       "model": "gpt-4o-mini-2024-07-18",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 594.55,
+      "latency_ms": 790.59,
       "model_returned": "gpt-4o-mini-2024-07-18",
       "error_type": null,
       "error_message": null
@@ -239,7 +239,7 @@
       "model": "gpt-5.1",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 1384.23,
+      "latency_ms": 493.45,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Could not finish the message because max_tokens or model output limit was reached. Please try again with higher max_tokens."
@@ -248,7 +248,7 @@
       "model": "gpt-5.1-2025-11-13",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 834.17,
+      "latency_ms": 467.09,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Could not finish the message because max_tokens or model output limit was reached. Please try again with higher max_tokens."
@@ -257,7 +257,7 @@
       "model": "gpt-5.2",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 1002.5,
+      "latency_ms": 833.46,
       "model_returned": "gpt-5.2-2025-12-11",
       "error_type": null,
       "error_message": null
@@ -266,7 +266,7 @@
       "model": "gpt-5.2-2025-12-11",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 1030.07,
+      "latency_ms": 836.49,
       "model_returned": "gpt-5.2-2025-12-11",
       "error_type": null,
       "error_message": null
@@ -275,7 +275,7 @@
       "model": "gpt-5.2-pro",
       "supports_logprobs": false,
       "http_status": 404,
-      "latency_ms": 121.62,
+      "latency_ms": 402.54,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "This is not a chat model and thus not supported in the v1/chat/completions endpoint. Did you mean to use v1/completions?"
@@ -284,7 +284,7 @@
       "model": "gpt-5.2-pro-2025-12-11",
       "supports_logprobs": false,
       "http_status": 404,
-      "latency_ms": 109.01,
+      "latency_ms": 118.33,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "This is not a chat model and thus not supported in the v1/chat/completions endpoint. Did you mean to use v1/completions?"
@@ -293,7 +293,7 @@
       "model": "gpt-5.3-codex",
       "supports_logprobs": false,
       "http_status": 403,
-      "latency_ms": 69.43,
+      "latency_ms": 67.64,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "You are not allowed to request logprobs from this model"
@@ -302,7 +302,7 @@
       "model": "gpt-5.4",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 918.71,
+      "latency_ms": 856.72,
       "model_returned": "gpt-5.4-2026-03-05",
       "error_type": null,
       "error_message": null
@@ -311,7 +311,7 @@
       "model": "gpt-5.4-2026-03-05",
       "supports_logprobs": false,
       "http_status": 403,
-      "latency_ms": 105.81,
+      "latency_ms": 311.12,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "You are not allowed to request logprobs from this model"
@@ -320,7 +320,7 @@
       "model": "gpt-5.4-mini",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 811.42,
+      "latency_ms": 790.6,
       "model_returned": "gpt-5.4-mini-2026-03-17",
       "error_type": null,
       "error_message": null
@@ -329,7 +329,7 @@
       "model": "gpt-5.4-mini-2026-03-17",
       "supports_logprobs": false,
       "http_status": 403,
-      "latency_ms": 55.41,
+      "latency_ms": 69.22,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "You are not allowed to request logprobs from this model"
@@ -338,7 +338,7 @@
       "model": "gpt-5.4-nano",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 603.61,
+      "latency_ms": 732.61,
       "model_returned": "gpt-5.4-nano-2026-03-17",
       "error_type": null,
       "error_message": null
@@ -347,7 +347,7 @@
       "model": "gpt-5.4-nano-2026-03-17",
       "supports_logprobs": true,
       "http_status": 200,
-      "latency_ms": 2705.28,
+      "latency_ms": 793.0,
       "model_returned": "gpt-5.4-nano-2026-03-17",
       "error_type": null,
       "error_message": null
@@ -356,7 +356,7 @@
       "model": "gpt-5.4-pro",
       "supports_logprobs": false,
       "http_status": 403,
-      "latency_ms": 122.65,
+      "latency_ms": 85.51,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "You are not allowed to request logprobs from this model"
@@ -365,7 +365,7 @@
       "model": "gpt-5.4-pro-2026-03-05",
       "supports_logprobs": false,
       "http_status": 403,
-      "latency_ms": 304.98,
+      "latency_ms": 71.22,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "You are not allowed to request logprobs from this model"
@@ -374,25 +374,25 @@
       "model": "gpt-5.5",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 164.11,
+      "latency_ms": 108.51,
       "model_returned": null,
       "error_type": "invalid_request_error",
-      "error_message": "Unsupported parameter: 'logprobs' is not supported with this model."
+      "error_message": "With this reasoning effort, omit the listed fields to keep the model's defaults or use {\"logprobs\": false}. Omit 'top_logprobs' in either case."
     },
     {
       "model": "gpt-5.5-2026-04-23",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 255.93,
+      "latency_ms": 129.03,
       "model_returned": null,
       "error_type": "invalid_request_error",
-      "error_message": "Unsupported parameter: 'logprobs' is not supported with this model."
+      "error_message": "With this reasoning effort, omit the listed fields to keep the model's defaults or use {\"logprobs\": false}. Omit 'top_logprobs' in either case."
     },
     {
       "model": "gpt-5.5-pro",
       "supports_logprobs": false,
       "http_status": 403,
-      "latency_ms": 57.18,
+      "latency_ms": 95.25,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "You are not allowed to request logprobs from this model"
@@ -401,7 +401,7 @@
       "model": "gpt-5.5-pro-2026-04-23",
       "supports_logprobs": false,
       "http_status": 403,
-      "latency_ms": 74.8,
+      "latency_ms": 82.7,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "You are not allowed to request logprobs from this model"
@@ -410,34 +410,34 @@
       "model": "gpt-5.6-luna",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 120.68,
+      "latency_ms": 196.88,
       "model_returned": null,
       "error_type": "invalid_request_error",
-      "error_message": "Unsupported parameter: 'logprobs' is not supported with this model."
+      "error_message": "With this reasoning effort, omit the listed fields to keep the model's defaults or use {\"logprobs\": false}. Omit 'top_logprobs' in either case."
     },
     {
       "model": "gpt-5.6-sol",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 108.48,
+      "latency_ms": 216.22,
       "model_returned": null,
       "error_type": "invalid_request_error",
-      "error_message": "Unsupported parameter: 'logprobs' is not supported with this model."
+      "error_message": "With this reasoning effort, omit the listed fields to keep the model's defaults or use {\"logprobs\": false}. Omit 'top_logprobs' in either case."
     },
     {
       "model": "gpt-5.6-terra",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 122.1,
+      "latency_ms": 131.99,
       "model_returned": null,
       "error_type": "invalid_request_error",
-      "error_message": "Unsupported parameter: 'logprobs' is not supported with this model."
+      "error_message": "With this reasoning effort, omit the listed fields to keep the model's defaults or use {\"logprobs\": false}. Omit 'top_logprobs' in either case."
     },
     {
       "model": "gpt-6-astra",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 85.44,
+      "latency_ms": 123.85,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -446,7 +446,7 @@
       "model": "gpt-6-astra-healthcare",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 116.4,
+      "latency_ms": 123.17,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -455,7 +455,7 @@
       "model": "gpt-6-luna",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 102.62,
+      "latency_ms": 100.79,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -464,7 +464,7 @@
       "model": "gpt-6-luna-healthcare",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 115.68,
+      "latency_ms": 162.27,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -473,7 +473,7 @@
       "model": "gpt-6-sol",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 124.2,
+      "latency_ms": 99.72,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -482,7 +482,7 @@
       "model": "gpt-6.1-sol",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 99.96,
+      "latency_ms": 160.01,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -491,7 +491,7 @@
       "model": "gpt-6.1-sol-healthcare",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 88.89,
+      "latency_ms": 140.19,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -500,7 +500,7 @@
       "model": "gpt-6.1-terra",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 227.57,
+      "latency_ms": 142.28,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -509,7 +509,7 @@
       "model": "gpt-6.1-terra-healthcare",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 86.79,
+      "latency_ms": 111.25,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -518,7 +518,7 @@
       "model": "gpt-6.2-astra",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 127.1,
+      "latency_ms": 120.41,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -527,7 +527,7 @@
       "model": "gpt-6.2-astra-healthcare",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 110.73,
+      "latency_ms": 127.55,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -536,7 +536,7 @@
       "model": "gpt-6.2-sol",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 141.95,
+      "latency_ms": 99.26,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -545,7 +545,7 @@
       "model": "gpt-6.2-sol-healthcare",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 101.4,
+      "latency_ms": 116.72,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -554,7 +554,7 @@
       "model": "gpt-6.3-astra",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 126.09,
+      "latency_ms": 124.96,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -563,7 +563,7 @@
       "model": "gpt-6.3-astra-healthcare",
       "supports_logprobs": false,
       "http_status": 400,
-      "latency_ms": 131.28,
+      "latency_ms": 106.59,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead."
@@ -572,7 +572,7 @@
       "model": "gpt-live-1",
       "supports_logprobs": false,
       "http_status": 403,
-      "latency_ms": 99.42,
+      "latency_ms": 64.61,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "You are not allowed to request logprobs from this model"
@@ -581,7 +581,7 @@
       "model": "gpt-live-1.1",
       "supports_logprobs": false,
       "http_status": 404,
-      "latency_ms": 88.82,
+      "latency_ms": 123.87,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "This is not a chat model and thus not supported in the v1/chat/completions endpoint. Did you mean to use v1/completions?"
@@ -590,7 +590,7 @@
       "model": "gpt-live-1.2",
       "supports_logprobs": false,
       "http_status": 503,
-      "latency_ms": 59.64,
+      "latency_ms": 88.49,
       "model_returned": null,
       "error_type": "invalid_request_error",
       "error_message": "No available capacity was found for the model"
